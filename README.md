@@ -14,6 +14,7 @@ A new lecture comes out every Monday and the lab solution follows on Friday.
 | 7 | Esports Tournament Qualifying: user input with `IO.readln`, `if`/`else`, random numbers in a range | [EsportTournament.java](lab-07-esports-tournament/EsportTournament.java) |
 | 8 | Pet Recommender: nested `if`, compound Boolean operators `&&` and `\|\|`, equivalent Boolean expressions | [PetRecommender.java](lab-08-pet-recommender/PetRecommender.java) |
 | 10 | Reading Club: `while` loops, running totals, loop control variables, off-by-one edge cases | [ReadingClub.java](lab-10-reading-club/ReadingClub.java) |
+| 11 | Donation Drive: `for` loops, sum/average, frequency count, finding the max | [DonationCenter.java](lab-11-donation-drive/DonationCenter.java) |
 
 ## Running a solution
 
