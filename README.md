@@ -15,6 +15,7 @@ A new lecture comes out every Monday and the lab solution follows on Friday.
 | 8 | Pet Recommender: nested `if`, compound Boolean operators `&&` and `\|\|`, equivalent Boolean expressions | [PetRecommender.java](lab-08-pet-recommender/PetRecommender.java) |
 | 10 | Reading Club: `while` loops, running totals, loop control variables, off-by-one edge cases | [ReadingClub.java](lab-10-reading-club/ReadingClub.java) |
 | 11 | Donation Drive: `for` loops, sum/average, frequency count, finding the max | [DonationCenter.java](lab-11-donation-drive/DonationCenter.java) |
+| 12 | Spoiler Alert: string algorithms, walking a string with `substring`, staying in bounds, building a new `String` | [SpoilerAlert.java](lab-12-spoiler-alert/SpoilerAlert.java) |
 
 ## Running a solution
 
